@@ -1,51 +1,98 @@
-# InsightFlow – Research & Content Summarization Platform
 
-InsightFlow is a Spring Boot-based application that generates concise summaries from selected web content using Google's Gemini API.
+# InsightFlow – AI-Powered Research Assistant
 
-## Features
+An intelligent research and content summarization application
+powered by Google Gemini LLM API, Java, and Spring Boot.
 
-- Summarize selected webpage content
-- AI-powered content processing using Gemini API
-- REST APIs built with Spring Boot
+## Overview
+
+InsightFlow helps users process large amounts of web content
+by generating concise, AI-powered summaries.
+
+The application integrates a browser extension with a Spring Boot
+backend and Google's Gemini API to automate content analysis
+and improve research productivity.
+
+## Key Features
+
+- AI-powered content summarization
+- Google Gemini LLM API integration
+- Prompt construction and engineering
+- Automated processing of selected web content
 - Browser extension integration
-- Clean controller-service architecture
-- JSON request/response handling
+- RESTful backend services
+- JSON request and response processing
+- Layered controller-service architecture
 
-## Tech Stack
+## Technology Stack
 
-- Java
-- Spring Boot
-- Gemini API
-- Spring WebClient
-- REST APIs
-- Maven
-- Browser Extension
+| Category | Technologies |
+|---|---|
+| Programming | Java |
+| Backend | Spring Boot |
+| Generative AI | Google Gemini API |
+| AI Integration | LLM APIs, Prompt Engineering |
+| API Communication | Spring WebClient, REST APIs |
+| Client | Browser Extension |
+| Build Tool | Maven |
 
-## Architecture
+## System Architecture
 
-Browser Extension → Spring Boot API → Service Layer → Gemini API → Generated Summary
+Browser Extension
+        |
+        v
+Spring Boot REST API
+        |
+        v
+Research Service
+        |
+        v
+Prompt Construction
+        |
+        v
+Google Gemini LLM API
+        |
+        v
+AI-Generated Summary
 
 ## How It Works
 
-1. User selects content on a webpage.
-2. Browser extension sends the content to the Spring Boot backend.
-3. Backend creates a prompt and sends it to Gemini API.
-4. Gemini generates a summary.
-5. Summary is returned and displayed to the user.
+1. The user selects content from a webpage.
+2. The browser extension sends the selected text to the backend.
+3. The backend constructs a prompt for the Gemini model.
+4. Spring WebClient sends the request to the Gemini API.
+5. The application processes the generated response.
+6. The AI-generated summary is returned to the user.
+
+## AI Engineering Concepts
+
+- Large Language Model integration
+- Prompt engineering
+- Natural language content summarization
+- AI-powered workflow automation
+- External AI service integration
+- Structured API response processing
+
+## Use Cases
+
+- Research assistance
+- Web article summarization
+- Information extraction
+- Knowledge management
+- Learning and productivity tools
 
 ## Future Enhancements
 
-- User Authentication
-- Summary History
-- Multiple Summary Formats
-- Database Integration
-- Support for Multiple AI Providers
+- Retrieval-Augmented Generation (RAG)
+- Document and PDF summarization
+- Vector database integration
+- Semantic search using embeddings
+- Multiple LLM provider support
+- Summary history and persistence
+- User authentication
 
-## Learning Outcomes
+## Author
 
-- Spring Boot REST API Development
-- External API Integration
-- Spring WebClient
-- JSON Processing
-- Browser Extension Integration
-- Prompt Engineering Basics
+Ojas Pratap Singh
+
+Software Developer | Java | Spring Boot | Generative AI 
